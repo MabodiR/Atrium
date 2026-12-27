@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.expo/
+dist/
+.env
+.env.*
+!.env.example
+**/vendor/
+**/storage/*.key
+.DS_Store
+*.tsbuildinfo
+artifacts/qa/
+.local-tools/

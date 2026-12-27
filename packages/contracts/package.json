@@ -1,0 +1,7 @@
+{
+  "name": "@atrium/contracts",
+  "private": true,
+  "version": "0.0.0",
+  "types": "client.d.ts",
+  "main": "client.js"
+}

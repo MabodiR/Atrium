@@ -1,0 +1,338 @@
+[
+  {
+    "id": "welcome",
+    "group": "Public",
+    "title": "Index / welcome",
+    "purpose": "Main entry point; space value proposition, registration and login.",
+    "actions": "Sign up / Log in"
+  },
+  {
+    "id": "login",
+    "group": "Account",
+    "title": "Login",
+    "purpose": "Email and password; reset link, secure login and errors.",
+    "actions": "Authenticate / Forgot password"
+  },
+  {
+    "id": "password-reset",
+    "group": "Account",
+    "title": "Password reset",
+    "purpose": "Secure account recovery request and confirmation.",
+    "actions": "Send reset link"
+  },
+  {
+    "id": "register",
+    "group": "Account",
+    "title": "Registration — Account",
+    "purpose": "First step; age eligibility and identity credentials.",
+    "actions": "Next / Login"
+  },
+  {
+    "id": "verify",
+    "group": "Account",
+    "title": "Registration — Verify",
+    "purpose": "One-time code and resend with rate limits.",
+    "actions": "Verify / Resend"
+  },
+  {
+    "id": "spaces",
+    "group": "Onboarding",
+    "title": "Registration — Select spaces",
+    "purpose": "One or many spaces; no cross-space disclosure.",
+    "actions": "Select / Continue"
+  },
+  {
+    "id": "profession",
+    "group": "Onboarding",
+    "title": "Registration — Profession",
+    "purpose": "Industry → profession → specialty taxonomy.",
+    "actions": "Select / Continue"
+  },
+  {
+    "id": "dating-onboard",
+    "group": "Onboarding",
+    "title": "Registration — Dating profile",
+    "purpose": "Independent dating intent, photos, interests and preferences.",
+    "actions": "Save draft / Continue"
+  },
+  {
+    "id": "mentorship-onboard",
+    "group": "Onboarding",
+    "title": "Registration — Mentorship profile",
+    "purpose": "Mentor / mentee / both; goals, expertise and capacity.",
+    "actions": "Save draft / Continue"
+  },
+  {
+    "id": "review",
+    "group": "Onboarding",
+    "title": "Registration — Privacy review",
+    "purpose": "Review active spaces and visibility separately.",
+    "actions": "Activate / Edit"
+  },
+  {
+    "id": "home",
+    "group": "Core",
+    "title": "Space switcher",
+    "purpose": "Four opt-in connection spaces under one account.",
+    "actions": "Enter / Activate / Pause"
+  },
+  {
+    "id": "connect",
+    "group": "Core",
+    "title": "Connect — Overview",
+    "purpose": "Space-scoped requests and existing connections.",
+    "actions": "Accept / Decline / Review"
+  },
+  {
+    "id": "explore",
+    "group": "Core",
+    "title": "Explore — Overview",
+    "purpose": "Switch space, discover profiles and filter.",
+    "actions": "Select space / Filters"
+  },
+  {
+    "id": "inbox",
+    "group": "Core",
+    "title": "Inbox — Overview",
+    "purpose": "Space-scoped conversation inbox; clear context indicator.",
+    "actions": "Open conversation"
+  },
+  {
+    "id": "profile",
+    "group": "Core",
+    "title": "Profile — Account",
+    "purpose": "One identity, four independent profile controls.",
+    "actions": "Edit / Pause / Visibility"
+  },
+  {
+    "id": "my-dating-profile",
+    "group": "Account",
+    "title": "Edit my Dating profile",
+    "purpose": "Only your dating intentions, photos and dating interests.",
+    "actions": "Save / Pause dating"
+  },
+  {
+    "id": "my-mentorship-profile",
+    "group": "Account",
+    "title": "Edit my Mentorship profile",
+    "purpose": "Separate mentor/mentee role, goals, expertise, capacity and visibility.",
+    "actions": "Save / Pause mentorship"
+  },
+  {
+    "id": "my-business-profile",
+    "group": "Account",
+    "title": "Edit my Business profile",
+    "purpose": "Venture stage, business partner preferences, opportunity visibility.",
+    "actions": "Save / Pause business"
+  },
+  {
+    "id": "my-networking-profile",
+    "group": "Account",
+    "title": "Edit my Networking profile",
+    "purpose": "Professional headline, skills, industry and networking visibility.",
+    "actions": "Save / Pause networking"
+  },
+  {
+    "id": "dating-explore",
+    "group": "Dating",
+    "title": "Dating — Discover",
+    "purpose": "Dating-only recommendations; Like / Pass.",
+    "actions": "Like / Pass / View"
+  },
+  {
+    "id": "dating-profile",
+    "group": "Dating",
+    "title": "Dating — Person profile",
+    "purpose": "Intention, bio, photos and interests.",
+    "actions": "Like / Block / Report"
+  },
+  {
+    "id": "dating-filters",
+    "group": "Dating",
+    "title": "Dating — Filters",
+    "purpose": "Age, distance and profession filters; premium specialty lock.",
+    "actions": "Apply / Clear"
+  },
+  {
+    "id": "dating-likes",
+    "group": "Dating",
+    "title": "Dating — Likes & Matches",
+    "purpose": "Mutual likes, private dating matches.",
+    "actions": "Review / Open chat"
+  },
+  {
+    "id": "dating-match",
+    "group": "Dating",
+    "title": "Dating — It’s a match",
+    "purpose": "Mutual match celebration with chat or continue.",
+    "actions": "Chat / Continue"
+  },
+  {
+    "id": "dating-chat",
+    "group": "Dating",
+    "title": "Dating — Conversation",
+    "purpose": "Mutual match text conversation; safety controls.",
+    "actions": "Send / Unmatch / Report"
+  },
+  {
+    "id": "mentorship-explore",
+    "group": "Mentorship",
+    "title": "Mentorship — Discover",
+    "purpose": "Mentor cards by sector, skill, mode and availability.",
+    "actions": "View / Filter"
+  },
+  {
+    "id": "mentor-profile",
+    "group": "Mentorship",
+    "title": "Mentorship — Mentor profile",
+    "purpose": "Expertise, capacity, boundaries and availability.",
+    "actions": "Request mentorship"
+  },
+  {
+    "id": "mentor-request",
+    "group": "Mentorship",
+    "title": "Mentorship — Request",
+    "purpose": "Mentee goals, learning needs, introduction.",
+    "actions": "Submit / Cancel"
+  },
+  {
+    "id": "mentor-dashboard",
+    "group": "Mentorship",
+    "title": "Mentorship — Dashboard",
+    "purpose": "Mentor receives, reviews and manages requests.",
+    "actions": "Accept / Decline"
+  },
+  {
+    "id": "mentor-workspace",
+    "group": "Mentorship",
+    "title": "Mentorship — Workspace",
+    "purpose": "Goals, milestones, resources, conversation.",
+    "actions": "Update milestone"
+  },
+  {
+    "id": "mentorship-inbox",
+    "group": "Mentorship",
+    "title": "Mentorship — Inbox",
+    "purpose": "Mentorship conversations only.",
+    "actions": "Open chat"
+  },
+  {
+    "id": "business-explore",
+    "group": "Business",
+    "title": "Business — Discover",
+    "purpose": "Venture and collaborator opportunities by sector.",
+    "actions": "View / Filter"
+  },
+  {
+    "id": "business-detail",
+    "group": "Business",
+    "title": "Business — Opportunity",
+    "purpose": "Venture stage, sought role, contribution, goals.",
+    "actions": "Propose collaboration"
+  },
+  {
+    "id": "business-proposal",
+    "group": "Business",
+    "title": "Business — Proposal",
+    "purpose": "Purpose-specific proposal before private chat.",
+    "actions": "Submit proposal"
+  },
+  {
+    "id": "business-connect",
+    "group": "Business",
+    "title": "Business — Connections",
+    "purpose": "Proposal statuses and active collaborations.",
+    "actions": "Review / Accept"
+  },
+  {
+    "id": "business-inbox",
+    "group": "Business",
+    "title": "Business — Inbox",
+    "purpose": "Private conversations with accepted business partners only.",
+    "actions": "Open / Reply / Disconnect"
+  },
+  {
+    "id": "networking-explore",
+    "group": "Networking",
+    "title": "Networking — Discover",
+    "purpose": "Find professionals by industry and expertise.",
+    "actions": "View / Connect"
+  },
+  {
+    "id": "networking-profile",
+    "group": "Networking",
+    "title": "Networking — Professional profile",
+    "purpose": "Professional headline, skills and networking intent.",
+    "actions": "Request connection"
+  },
+  {
+    "id": "networking-connect",
+    "group": "Networking",
+    "title": "Networking — Invitations",
+    "purpose": "Received invites and accepted professional connections.",
+    "actions": "Accept / Decline"
+  },
+  {
+    "id": "networking-inbox",
+    "group": "Networking",
+    "title": "Networking — Inbox",
+    "purpose": "Professional networking conversations only.",
+    "actions": "Open chat"
+  },
+  {
+    "id": "plans",
+    "group": "Commerce",
+    "title": "Subscription plans",
+    "purpose": "Free, Gold, Executive with space-specific capabilities.",
+    "actions": "Compare / Upgrade"
+  },
+  {
+    "id": "checkout",
+    "group": "Commerce",
+    "title": "Subscription checkout",
+    "purpose": "Payment intent, consent and renewal policy.",
+    "actions": "Confirm / Cancel"
+  },
+  {
+    "id": "notifications",
+    "group": "Account",
+    "title": "Notifications",
+    "purpose": "Filter by active space and notification type.",
+    "actions": "Read / Preferences"
+  },
+  {
+    "id": "settings",
+    "group": "Account",
+    "title": "Account settings",
+    "purpose": "Security, data privacy, localisation and active spaces.",
+    "actions": "Save / Manage"
+  },
+  {
+    "id": "safety",
+    "group": "Safety",
+    "title": "Safety centre",
+    "purpose": "Block, report, unmatch, guidance and help.",
+    "actions": "Report / Block"
+  },
+  {
+    "id": "report",
+    "group": "Safety",
+    "title": "Report a member",
+    "purpose": "Reason, details, evidence optional, send.",
+    "actions": "Submit report"
+  },
+  {
+    "id": "admin",
+    "group": "Administration",
+    "title": "Admin dashboard",
+    "purpose": "Operational and moderation summary; no unrestricted chat access.",
+    "actions": "Open moderation"
+  },
+  {
+    "id": "moderation",
+    "group": "Administration",
+    "title": "Moderation queue",
+    "purpose": "Access-restricted cases, decisions and appeal workflow.",
+    "actions": "Review case"
+  }
+]

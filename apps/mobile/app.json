@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Atrium",
+    "slug": "connection-platform",
+    "version": "0.0.1",
+    "scheme": "connection-platform",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.connectionplatform"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

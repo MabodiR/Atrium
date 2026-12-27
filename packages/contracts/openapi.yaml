@@ -1,0 +1,42 @@
+openapi: 3.0.3
+info:
+  title: Connection Platform API
+  version: 0.1.0
+servers:
+  - url: http://localhost:8000/api/v1
+paths:
+  /health:
+    get:
+      operationId: health
+      responses:
+        '200':
+          description: Process is running; this does not assert database readiness.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status, version]
+                properties:
+                  status: {type: string, enum: [ok]}
+                  version: {type: string}
+  /spaces:
+    get:
+      operationId: listSpaces
+      responses:
+        '200':
+          description: Public space availability; no member information.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      required: [id, name, enabled]
+                      properties:
+                        id: {type: string}
+                        name: {type: string}
+                        enabled: {type: boolean}

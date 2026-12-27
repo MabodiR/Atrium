@@ -1,0 +1,30 @@
+appId: ${APP_ID}
+---
+- openLink: ${EXPO_URL}
+- extendedWaitUntil:
+    visible: "Good things begin with people."
+    timeout: 90000
+- takeScreenshot: ${SCREENSHOT_DIR}/${PLATFORM}-welcome-top
+- scrollUntilVisible:
+    element: "Preview navigation"
+    direction: DOWN
+    timeout: 30000
+- takeScreenshot: ${SCREENSHOT_DIR}/${PLATFORM}-welcome-bottom
+- tapOn: "Preview navigation"
+- assertVisible:
+    id: "preview-heading-explore"
+- takeScreenshot: ${SCREENSHOT_DIR}/${PLATFORM}-explore
+- tapOn: "Connect"
+- assertVisible:
+    id: "preview-heading-connect"
+- takeScreenshot: ${SCREENSHOT_DIR}/${PLATFORM}-connect
+- tapOn: "Inbox"
+- assertVisible:
+    id: "preview-heading-inbox"
+- takeScreenshot: ${SCREENSHOT_DIR}/${PLATFORM}-inbox
+- tapOn: "Profile"
+- assertVisible:
+    id: "preview-heading-profile"
+- takeScreenshot: ${SCREENSHOT_DIR}/${PLATFORM}-profile
+- tapOn: "Back to welcome"
+- assertVisible: "Good things begin with people."
